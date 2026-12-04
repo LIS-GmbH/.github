@@ -20,6 +20,6 @@ In addition to standard products, we develop individually customized solutions -
 
 We're always looking for new talents. Currently we offer the following vacancies:
 
-* Full-Stack-Developer (.NET8, ASP.Net-Core8, EFC, SQL, Angular, Docker)
+* Full-Stack-Developer (.NET 10+, ASPNET.Core, EFC, SQL, Angular, Docker)
 
 Feel free to send us your CV at [info(at)lis-gmbh.com](mailto:info@lis-gmbh.com).
